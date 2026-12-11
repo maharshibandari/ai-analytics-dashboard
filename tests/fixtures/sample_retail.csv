@@ -1,0 +1,15 @@
+source_sheet,invoice_no,stock_code,description,quantity,invoice_ts,price,customer_id,country
+Year 2009-2010,500001,A1,Widget A,2,2010-01-05 10:00:00,10.00,1001,United Kingdom
+Year 2009-2010,500001,A2,Widget B,1,2010-01-05 10:00:00,5.00,1001,United Kingdom
+Year 2009-2010,500001,POST,POSTAGE,1,2010-01-05 10:00:00,4.95,1001,United Kingdom
+Year 2009-2010,500002,A1,Widget A,4,2010-01-20 11:30:00,10.00,1002,United Kingdom
+Year 2009-2010,500002,A1,Widget A,4,2010-01-20 11:30:00,10.00,1002,United Kingdom
+Year 2009-2010,500003,A2,Widget B,3,2010-02-02 09:15:00,5.00,1001,United Kingdom
+Year 2009-2010,500004,A1,Widget A,1,2010-02-10 14:00:00,10.00,1003,United Kingdom
+Year 2009-2010,C500005,A1,Widget A,-1,2010-02-11 14:00:00,10.00,1003,United Kingdom
+Year 2009-2010,500006,A2,Widget B,2,2010-03-01 10:00:00,5.00,,United Kingdom
+Year 2009-2010,500007,A1,Widget A,1,2010-03-02 10:00:00,0.00,1004,United Kingdom
+Year 2009-2010,500008,A1,Widget A,5,2010-03-03 10:00:00,10.00,1004,United Kingdom
+Year 2009-2010,500009,A1,Widget A,-2,2010-03-04 10:00:00,10.00,1004,United Kingdom
+Year 2009-2010,500010,A1,Widget A,1,2010-12-05 10:00:00,12.00,1002,United Kingdom
+Year 2010-2011,500010,A1,Widget A,1,2010-12-05 10:00:00,12.00,1002,United Kingdom

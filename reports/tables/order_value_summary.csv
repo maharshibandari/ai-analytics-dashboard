@@ -1,0 +1,2 @@
+orders,mean_order_value,median_order_value,p90_order_value,p99_order_value,max_order_value,mean_units_per_order,mean_lines_per_order
+39516,497.1,301.23,905.56,4103.92,168469.6,283.12,25.39

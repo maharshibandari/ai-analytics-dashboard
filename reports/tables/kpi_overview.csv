@@ -1,0 +1,2 @@
+first_date,last_date,staged_lines,invoices,products,identified_customers,gross_merchandise_revenue,fee_revenue,returns_value,net_revenue,return_rate_pct,sales_orders,average_order_value,revenue_identified_customer_pct,revenue_anonymous_pct
+2009-12-01,2011-12-09,1033034,53628,5305,5852,19643324.82,-71880.42,716462.57,18854981.83,3.65,39516,497.1,86.89,13.11

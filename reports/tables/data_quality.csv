@@ -1,0 +1,10 @@
+issue,rows_affected,pct_of_delivered_rows,value_impact_gbp,handling
+rows delivered by the workbook (both sheets),1067371,100.0,0.0,raw
+lines with no customer id,235151,22.03,2575293.95,"kept, customer_key = 0"
+cross-sheet overlap copies dropped (2010-12-01..09),22523,2.11,377488.45,dropped
+cancellation invoices (line_type = return),17915,1.68,716462.57,"kept, excluded from revenue"
+exact duplicate lines collapsed,11814,1.11,54780.27,dropped
+"non-product lines (postage, fees, vouchers, adjustments)",5794,0.54,-71880.42,"kept, line_type = fee"
+lines with no description,4275,0.4,0.0,"kept, description null"
+negative quantity outside a cancellation invoice,3393,0.32,0.0,"kept, line_type = adjustment (-569314 units, no price)"
+lines priced at zero,2572,0.24,0.0,"kept, line_type = free (243643 units given away)"

@@ -1,0 +1,16 @@
+[project]
+name = "ai-analytics-dashboard"
+version = "1.0.0"
+description = "SQL-first business intelligence on the UCI Online Retail II dataset"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]

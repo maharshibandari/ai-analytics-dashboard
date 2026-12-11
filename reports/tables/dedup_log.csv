@@ -1,0 +1,4 @@
+step,n_lines,net_value,n_removed
+0. as delivered,1067371,19287250.57,0
+1. cross-sheet overlap copies dropped,1044848,18909762.12,22523
+2. exact duplicate lines collapsed,1033034,18854981.85,11814
